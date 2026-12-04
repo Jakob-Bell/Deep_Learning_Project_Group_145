@@ -1,0 +1,6 @@
+
+Retriever configuration: {'type': 'bm25', 'top_k': 10, 'dataset': 'fiqa'}
+Train results: {'recall': 0.3313401875901876, 'precision': 0.07327272727272925, 'mrr': 0.3329257575757565}
+Val results: {'recall': 0.33089206349206357, 'precision': 0.07120000000000029, 'mrr': 0.34109603174603165}
+Test results: {'recall': 0.3444671026846953, 'precision': 0.07808641975308682, 'mrr': 0.348077723887909}
+bm25

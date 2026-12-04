@@ -1,0 +1,12 @@
+[2026-12-01 11:01:10,960][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+[2026-12-01 11:01:11,080][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+[2026-12-01 11:01:11,214][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+[2026-12-01 11:01:11,334][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+[2026-12-01 11:01:11,454][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+[2026-12-01 11:01:11,574][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+
+Retriever configuration: {'type': 'dpr', 'top_k': 10, 'dataset': 'fiqa'}
+Train results: {'recall': 0.05089826839826838, 'precision': 0.009072727272727347, 'mrr': 0.03114740259740258}
+Val results: {'recall': 0.009052380952380952, 'precision': 0.0026, 'mrr': 0.008277777777777778}
+Test results: {'recall': 0.01598875661375661, 'precision': 0.003703703703703705, 'mrr': 0.010343792866941015}
+dpr

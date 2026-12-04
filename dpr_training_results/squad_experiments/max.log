@@ -1,0 +1,22 @@
+[2026-12-01 17:08:17,511][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+[2026-12-01 17:08:17,642][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+[2026-12-01 17:08:17,777][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+[2026-12-01 17:08:17,897][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+[2026-12-01 17:08:18,015][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+[2026-12-01 17:08:18,133][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+epoch 1/12 | train loss  3.7195 | val loss  3.5013
+ saved best val loss so far
+epoch 2/12 | train loss  2.7055 | val loss  3.0191
+ saved best val loss so far
+epoch 3/12 | train loss  1.9175 | val loss  2.8090
+ saved best val loss so far
+epoch 4/12 | train loss  1.4264 | val loss  2.7785
+ saved best val loss so far
+epoch 5/12 | train loss  1.1233 | val loss  2.7997
+epoch 6/12 | train loss  0.9176 | val loss  2.9588
+epoch 7/12 | train loss  0.7684 | val loss  3.0344
+epoch 8/12 | train loss  0.6465 | val loss  3.1550
+epoch 9/12 | train loss  0.5555 | val loss  3.1953
+epoch 10/12 | train loss  0.4823 | val loss  3.3351
+epoch 11/12 | train loss  0.4237 | val loss  3.4855
+epoch 12/12 | train loss  0.3777 | val loss  3.6139

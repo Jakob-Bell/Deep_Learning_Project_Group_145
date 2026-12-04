@@ -1,0 +1,58 @@
+[2026-12-01 11:45:05,544][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+[2026-12-01 11:45:05,668][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+[2026-12-01 11:45:05,819][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+[2026-12-01 11:45:05,940][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+[2026-12-01 11:45:06,060][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+[2026-12-01 11:45:06,183][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+epoch 1/40 | train loss  4.1524 | val loss  4.1306
+ saved best val loss so far
+epoch 2/40 | train loss  4.0363 | val loss  3.9624
+ saved best val loss so far
+epoch 3/40 | train loss  3.7909 | val loss  3.7438
+ saved best val loss so far
+epoch 4/40 | train loss  3.5701 | val loss  3.8383
+epoch 5/40 | train loss  3.4092 | val loss  3.7193
+ saved best val loss so far
+epoch 6/40 | train loss  3.2221 | val loss  3.6896
+ saved best val loss so far
+epoch 7/40 | train loss  3.1126 | val loss  3.5906
+ saved best val loss so far
+epoch 8/40 | train loss  2.9559 | val loss  3.5981
+epoch 9/40 | train loss  2.8244 | val loss  3.6064
+epoch 10/40 | train loss  2.6785 | val loss  3.4795
+ saved best val loss so far
+epoch 11/40 | train loss  2.5595 | val loss  3.4283
+ saved best val loss so far
+epoch 12/40 | train loss  2.4305 | val loss  3.3964
+ saved best val loss so far
+epoch 13/40 | train loss  2.3211 | val loss  3.3452
+ saved best val loss so far
+epoch 14/40 | train loss  2.1956 | val loss  3.5220
+epoch 15/40 | train loss  2.1369 | val loss  3.2782
+ saved best val loss so far
+epoch 16/40 | train loss  2.0042 | val loss  3.4516
+epoch 17/40 | train loss  1.9499 | val loss  3.2789
+epoch 18/40 | train loss  1.8348 | val loss  3.3078
+epoch 19/40 | train loss  1.7672 | val loss  3.3080
+epoch 20/40 | train loss  1.7402 | val loss  3.2499
+ saved best val loss so far
+epoch 21/40 | train loss  1.6557 | val loss  3.3845
+epoch 22/40 | train loss  1.6001 | val loss  3.4052
+epoch 23/40 | train loss  1.5334 | val loss  3.4377
+epoch 24/40 | train loss  1.4674 | val loss  3.3288
+epoch 25/40 | train loss  1.4141 | val loss  3.3886
+epoch 26/40 | train loss  1.3484 | val loss  3.4099
+epoch 27/40 | train loss  1.3330 | val loss  3.5427
+epoch 28/40 | train loss  1.2861 | val loss  3.4622
+epoch 29/40 | train loss  1.2643 | val loss  3.4664
+epoch 30/40 | train loss  1.1824 | val loss  3.4863
+epoch 31/40 | train loss  1.1422 | val loss  3.4725
+epoch 32/40 | train loss  1.1125 | val loss  3.6349
+epoch 33/40 | train loss  1.0915 | val loss  3.5637
+epoch 34/40 | train loss  1.0437 | val loss  3.4110
+epoch 35/40 | train loss  1.0228 | val loss  3.5055
+epoch 36/40 | train loss  0.9761 | val loss  3.5226
+epoch 37/40 | train loss  0.9836 | val loss  3.5680
+epoch 38/40 | train loss  0.9280 | val loss  3.4740
+epoch 39/40 | train loss  0.9001 | val loss  3.6956
+epoch 40/40 | train loss  0.8790 | val loss  3.6990

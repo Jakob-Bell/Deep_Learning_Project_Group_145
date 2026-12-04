@@ -1,0 +1,22 @@
+defaults:
+  - _self_  # Hydra magic
+  - dataset: fiqa
+  - retriever: tf_idf # this is the defualt but we can override it with bm25 or dpr with python main.py python main.py retriever=X
+  - model: encoder # DPR needs the encoder setting
+
+training:
+  batch_size: 64 # B pairs per step = 63 in-batch negatives per question
+  epochs: 20 # Number of epochs the training will run for, 5500 training questions for fiqa
+  lr: 0.0002 # learning rate for AdamW (as in the course notebooks)
+  weight_decay: 0.01 # AdamW's default, written out explicitly
+  save_dir: weights # where the trained encoder weights are saved (relative to provided_code)
+
+device: cpu
+base_path: "."
+top_k: 10
+seed: 0 # fixed random seed so that runs only differ in the setting
+
+# Keep Hydra in the current directory to ensure relative paths are correct
+hydra:
+  run:
+    dir: "outputs/${dataset.name}/${retriever.method}"  # Separate directory for evaluation outputs

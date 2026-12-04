@@ -1,0 +1,6 @@
+
+Retriever configuration: {'type': 'dpr', 'top_k': 50, 'dataset': 'squad'}
+Train results: {'recall': 0.5859108034697275, 'precision': 0.011718216069387522, 'mrr': 0.13935163061910408}
+Val results: {'recall': 0.15853658536585366, 'precision': 0.003170731707317017, 'mrr': 0.02348404480841517}
+Test results: {'recall': 0.1359508041627247, 'precision': 0.0027190160832544445, 'mrr': 0.018153626473542944}
+dpr

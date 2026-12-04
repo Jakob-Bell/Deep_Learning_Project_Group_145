@@ -1,0 +1,23 @@
+defaults:
+  - _self_  # Hydra magic
+  - dataset: fiqa
+  - retriever: tf_idf
+  - model: encoder
+
+
+device: cpu
+base_path: "."
+top_k: 10
+
+training:
+  batch_size: 64 # B pairs per step = 63 in-batch negatives per question
+  epochs: 20 # passes over the 5500 training questions (~85 steps each)
+  lr: 0.0002 # learning rate for AdamW (as in the course notebooks)
+  weight_decay: 0.01 # AdamW's default
+  save_dir: weights # encoder weights are saved here
+
+
+# Keep Hydra in the current directory to ensure relative paths are correct
+hydra:
+  run:
+    dir: "outputs/tf_idf/" #separate directory for evaluation outputs

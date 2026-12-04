@@ -1,0 +1,15 @@
+
+# this is my custom anaconda env that I put together because in the past I hve encountered issues with 
+# anaconda and it downloading stuff like torch and transformers.
+name: deep_learning
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - hydra-core
+      - transformers
+      - torch
+      - datasets
+      - scipy

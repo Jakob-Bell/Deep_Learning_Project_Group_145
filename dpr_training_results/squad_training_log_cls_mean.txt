@@ -1,0 +1,123 @@
+===== SQuAD CLS pooling =====
+[2026-11-28 17:16:17,850][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+[2026-11-28 17:16:17,972][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+[2026-11-28 17:16:18,091][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+[2026-11-28 17:16:18,468][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+[2026-11-28 17:16:18,585][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+[2026-11-28 17:16:18,704][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+[2026-11-28 17:16:18,823][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+epoch 1/20 | train loss  3.6518 | val loss  3.5270
+ saved best val loss so far
+epoch 2/20 | train loss  2.7290 | val loss  3.1939
+ saved best val loss so far
+epoch 3/20 | train loss  2.0941 | val loss  3.0458
+ saved best val loss so far
+epoch 4/20 | train loss  1.6520 | val loss  3.1540
+epoch 5/20 | train loss  1.3465 | val loss  3.0968
+epoch 6/20 | train loss  1.1160 | val loss  3.3469
+epoch 7/20 | train loss  0.9527 | val loss  3.5106
+epoch 8/20 | train loss  0.8333 | val loss  3.5989
+epoch 9/20 | train loss  0.7326 | val loss  3.8332
+epoch 10/20 | train loss  0.6492 | val loss  3.9266
+epoch 11/20 | train loss  0.5797 | val loss  4.1790
+epoch 12/20 | train loss  0.5185 | val loss  4.1873
+epoch 13/20 | train loss  0.4693 | val loss  4.2853
+epoch 14/20 | train loss  0.4214 | val loss  4.4185
+epoch 15/20 | train loss  0.3819 | val loss  4.6092
+epoch 16/20 | train loss  0.3522 | val loss  4.7379
+epoch 17/20 | train loss  0.3170 | val loss  4.8323
+epoch 18/20 | train loss  0.2940 | val loss  4.9541
+epoch 19/20 | train loss  0.2732 | val loss  5.0564
+epoch 20/20 | train loss  0.2510 | val loss  5.2387
+===== SQuAD MEAN pooling =====
+[2026-11-28 17:49:08,116][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased "HTTP/1.1 307 Temporary Redirect"
+[2026-11-28 17:49:08,236][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+[2026-11-28 17:49:08,371][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+[2026-11-28 17:49:08,490][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+[2026-11-28 17:49:08,606][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/bert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+[2026-11-28 17:49:08,725][httpx2][INFO] - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+epoch 1/20 | train loss  3.4816 | val loss  3.3830
+ saved best val loss so far
+epoch 2/20 | train loss  2.3226 | val loss  2.9262
+ saved best val loss so far
+epoch 3/20 | train loss  1.5823 | val loss  2.7758
+ saved best val loss so far
+epoch 4/20 | train loss  1.1727 | val loss  2.8312
+epoch 5/20 | train loss  0.9086 | val loss  2.8972
+epoch 6/20 | train loss  0.7324 | val loss  3.0394
+epoch 7/20 | train loss  0.5995 | val loss  3.1484
+epoch 8/20 | train loss  0.4957 | val loss  3.3823
+epoch 9/20 | train loss  0.4179 | val loss  3.5230
+epoch 10/20 | train loss  0.3564 | val loss  3.6578
+epoch 11/20 | train loss  0.3137 | val loss  3.7698
+epoch 12/20 | train loss  0.2803 | val loss  3.8664
+epoch 13/20 | train loss  0.2512 | val loss  4.0355
+epoch 14/20 | train loss  0.2267 | val loss  4.0485
+epoch 15/20 | train loss  0.2093 | val loss  4.1129
+epoch 16/20 | train loss  0.1881 | val loss  4.2369
+epoch 17/20 | train loss  0.1742 | val loss  4.2865
+epoch 18/20 | train loss  0.1595 | val loss  4.4333
+epoch 19/20 | train loss  0.1522 | val loss  4.5753
+epoch 20/20 | train loss  0.1441 | val loss  4.5506
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@hpc.dtu.dk>
+Subject: Job 30457074: <dpr_squad> in cluster <dcc> Done
+
+Job <dpr_squad> was submitted from host <hpclogin1> by user <s266191> in cluster <dcc> at Sat Nov 28 17:13:43 2026
+Job was executed on host(s) <4*n-62-11-15>, in queue <gpuv100>, as user <s266191> in cluster <dcc> at Sat Nov 28 17:14:15 2026
+</zhome/35/8/236688> was used as the home directory.
+</zhome/35/8/236688/deep_learning/provided_code> was used as the working directory.
+Started at Sat Nov 28 17:14:15 2026
+Terminated at Sat Nov 28 18:20:42 2026
+Results reported at Sat Nov 28 18:20:42 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/bin/bash
+#BSUB -J dpr_squad
+#BSUB -q gpuv100
+#BSUB -gpu "num=1:mode=exclusive_process"
+#BSUB -n 4
+#BSUB -R "span[hosts=1]"
+#BSUB -R "rusage[mem=8GB]"
+#BSUB -W 03:00
+#BSUB -o logs/dpr_squad_%J.out
+#BSUB -e logs/dpr_squad_%J.err
+
+module load python3/3.11.9
+source ~/dpr-env/bin/activate
+cd ~/deep_learning/provided_code
+
+echo "===== SQuAD CLS pooling ====="
+python train_dpr.py device=cuda dataset=squad training.epochs=20 training.save_dir=weights_squad
+echo "===== SQuAD MEAN pooling ====="
+python train_dpr.py device=cuda dataset=squad training.epochs=20 model.pooling_type=mean training.save_dir=weights_squad_mean
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   4906.00 sec.
+    Max Memory :                                 1237 MB
+    Average Memory :                             1101.29 MB
+    Total Requested Memory :                     32768.00 MB
+    Delta Memory :                               31531.00 MB
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                16
+    Run time :                                   3987 sec.
+    Turnaround time :                            4019 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file <logs/dpr_squad_30457074.err> for stderr output of this job.
+

@@ -1,0 +1,12 @@
+pooling_type: 'mean' # mean | cls | max
+emb_dim: 128
+hidden_dim: 32
+n_heads: 4
+n_layers: 6
+feed_forward_dim: 768
+dropout: 0.1 # dropout rate as in all encoder layers (as in Vaswani et al. 2017)
+tokenizer: bert-base-uncased
+query_max_length: 64
+document_max_length: 256
+query_encoder_weights_path: null
+document_encoder_weights_path: null

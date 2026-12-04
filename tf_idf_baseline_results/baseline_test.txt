@@ -1,0 +1,3 @@
+Train results: {'recall': 0.17467720057720096}
+Val results: {'recall': 0.17278730158730154}
+Test results: {'recall': 0.16391950813247105}

@@ -1,0 +1,6 @@
+
+Retriever configuration: {'type': 'bm25', 'top_k': 10, 'dataset': 'squad'}
+Train results: {'recall': 0.8788974978408081, 'precision': 0.08788974978418111, 'mrr': 0.7396370064132907}
+Val results: {'recall': 0.9077581733264141, 'precision': 0.09077581733265316, 'mrr': 0.7697349589377339}
+Test results: {'recall': 0.8965941343424787, 'precision': 0.08965941343426177, 'mrr': 0.7601371431574796}
+bm25

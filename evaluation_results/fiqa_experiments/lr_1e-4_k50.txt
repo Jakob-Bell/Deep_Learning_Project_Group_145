@@ -1,0 +1,6 @@
+
+Retriever configuration: {'type': 'dpr', 'top_k': 50, 'dataset': 'fiqa'}
+Train results: {'recall': 0.41967213667458403, 'precision': 0.015050909090909196, 'mrr': 0.1345633241770895}
+Val results: {'recall': 0.09172455322455322, 'precision': 0.004120000000000003, 'mrr': 0.02506484727945816}
+Test results: {'recall': 0.08074984857392264, 'precision': 0.003796296296296299, 'mrr': 0.014914925895742167}
+dpr

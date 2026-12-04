@@ -1,0 +1,16 @@
+defaults:
+  - _self_  # Hydra magic
+  - dataset: fiqa
+  - retriever: tf_idf # this is the defualt but we can echange it with bm25 or dpr with python main.py python main.py retriever=X
+  - model: encoder # DPR needs the encoder setting
+
+
+
+device: cpu
+base_path: "."
+top_k: 10
+
+# Keep Hydra in the current directory to ensure relative paths are correct
+hydra:
+  run:
+    dir: "outputs/${retriever.method}"  # Separate directory for evaluation outputs

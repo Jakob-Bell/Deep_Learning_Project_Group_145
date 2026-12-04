@@ -1,0 +1,6 @@
+
+Retriever configuration: {'type': 'tf_idf', 'top_k': 10, 'dataset': 'squad'}
+Train results: {'recall': 0.5654829705473708, 'precision': 0.05654829705472336, 'mrr': 0.3422522214294743}
+Val results: {'recall': 0.5669434353918007, 'precision': 0.056694343539184074, 'mrr': 0.33362961384173084}
+Test results: {'recall': 0.5949858088930937, 'precision': 0.05949858088931641, 'mrr': 0.3663755988046444}
+tf_idf

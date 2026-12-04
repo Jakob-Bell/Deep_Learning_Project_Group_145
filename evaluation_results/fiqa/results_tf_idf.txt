@@ -1,0 +1,6 @@
+
+Retriever configuration: {'type': 'tf_idf', 'top_k': 10, 'dataset': 'fiqa'}
+Train results: {'recall': 0.17467720057720096, 'precision': 0.03872727272727173, 'mrr': 0.15733838383838417}
+Val results: {'recall': 0.17278730158730154, 'precision': 0.0388, 'mrr': 0.16434761904761913}
+Test results: {'recall': 0.16391950813247105, 'precision': 0.04182098765432108, 'mrr': 0.15573314716833245}
+tf_idf

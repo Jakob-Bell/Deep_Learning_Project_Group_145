@@ -1,0 +1,7 @@
+pretrained_name: bert-base-uncased # pretrained encoder 
+tokenizer: bert-base-uncased       # same tokenizer as our own encoder
+pooling_type: 'mean'               # same pooling as our final model
+query_max_length: 64
+document_max_length: 256
+query_encoder_weights_path: null
+document_encoder_weights_path: null

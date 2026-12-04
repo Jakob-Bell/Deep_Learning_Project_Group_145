@@ -1,0 +1,7 @@
+method: "bm25"
+
+# Setting K1 for freq saturation
+k1: 1.5
+
+# Setting b for doc length normalization (1 would be the max)
+b: 0.75
